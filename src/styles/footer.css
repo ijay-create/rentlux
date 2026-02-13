@@ -1,0 +1,198 @@
+.footer {
+  padding: 4rem 3rem;
+  background: #0a0f28;
+  color: white;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2.5rem;
+}
+
+.footer-brand h2 {
+  font-size: 1.6rem;
+  font-weight: 900;
+}
+
+.footer-brand p {
+  margin: 10px 0;
+  opacity: 0.7;
+  font-size: 0.95rem;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 12px;
+}
+
+.social-icons svg {
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.social-icons svg:hover {
+  color: var(--gold-main);
+  transform: scale(1.2);
+}
+
+/* Footer Links */
+.footer-links h4,
+.footer-app h4 {
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+}
+
+.footer-links a {
+  display: block;
+  margin: 6px 0;
+  font-size: 0.95rem;
+  opacity: 0.75;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  opacity: 1;
+  color: var(--gold-main);
+}
+
+/* App Store Buttons */
+.app-buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.app-buttons img {
+  width: 140px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.app-buttons img:hover {
+  transform: scale(1.05);
+}
+
+/* Copyright */
+.footer-copy {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 0.85rem;
+  opacity: 0.6;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  font-size: 1.4rem;
+}
+
+.social-icons svg {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-icons svg:hover {
+  color: var(--gold-main);
+  transform: scale(1.2);
+}
+
+/* Newsletter */
+.footer-newsletter h4 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.footer-newsletter p {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-bottom: 14px;
+}
+
+/* Tesla-style input */
+.newsletter-box {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  padding: 6px;
+  backdrop-filter: blur(10px);
+}
+
+.newsletter-box input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+}
+
+.newsletter-box input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.newsletter-box button {
+  background: var(--gold-main);
+  border: none;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newsletter-box button:hover {
+  background: white;
+  color: black;
+  transform: scale(1.05);
+}
+
+/* Toast popup */
+.toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #0f172a;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: 1px solid rgba(255,255,255,0.2);
+  backdrop-filter: blur(12px);
+  animation: toastIn 0.4s ease forwards;
+  z-index: 9999;
+}
+
+/* Tesla-style animation */
+@keyframes toastIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}

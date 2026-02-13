@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&display=swap');
+.services-page {
+  background: #0b0f19;
+  color: white;
+  min-height: 100vh;
+}
+
+/* HERO */
+.services-hero {
+  text-align: center;
+  padding: 5rem 2rem;
+  background: linear-gradient(to right, #000, #111);
+}
+
+.services-hero h1 {
+  font-size: 40px;
+  font-weight: 900;
+  font-family: "Alata", sans-serif;
+}
+
+.services-hero p {
+  max-width: 600px;
+  margin: 1rem auto;
+  color: #aaa;
+}
+
+/* GRID */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 4rem 3rem;
+}
+
+.service-card {
+  background: #121826;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #1f2937;
+  transition: 0.3s ease;
+  text-align: center;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  border-color: gold;
+}
+
+.service-icon {
+  font-size: 2.5rem;
+  color: #fdfdf9;
+  margin-bottom: 1rem;
+}
+
+.service-card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.service-card p {
+  color: #b0b0b0;
+  font-size: 0.95rem;
+}
+
+/* CTA */
+.services-cta {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(to right, gold, #ffb300);
+  color: #fefafa;
+}
+
+.services-cta h2 {
+  font-size: 2.5rem;
+  font-family: "Alata", sans-serif;
+  
+}
+
+.cta-btn {
+  margin-top: 1rem;
+  padding: 12px 30px;
+  border: none;
+  background: black;
+  color: white;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: white;
+  color: black;
+}

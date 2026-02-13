@@ -1,0 +1,25 @@
+:root {
+  --bg-dark: #050b18;
+  --bg-card: rgba(255,255,255,0.05);
+  --blue: #3b82f6;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --radius: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(circle at top, #eeeff1, #c9cacb);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
